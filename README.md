@@ -45,7 +45,7 @@ Options: `--image {synthetic,<file>}`,
 Outputs (edge maps, metrics `.xlsx`, figures) are written under
 `results/<image>_<operator>_<backend>_<detection>/`.
 
-## Reproduce the paper's results
+## Reproducing
 
 `run_all.sh` reruns every configuration reported in the paper
 (both images × three operators × simulation backends × detections),
